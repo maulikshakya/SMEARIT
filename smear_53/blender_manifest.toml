@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "smear_53"
+version = "1.4.0"
+name = "SMEAR for 5.3"
+tagline = "Smear frames for 3D animation, modified for Blender 5.3"
+maintainer = "Modified copy of SMEAR 1.1.8 by Jean Basset (Inria)"
+type = "add-on"
+website = "https://github.com/MoStyle/SMEAR"
+tags = ["Animation"]
+blender_version_min = "5.3.0"
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+files = "Load the add-on's own node groups"
