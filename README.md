@@ -5,11 +5,11 @@ Jean Basset, Pierre Bénard and Pascal Barla (Inria, MoStyle project).  Please c
 
 Tested with Blender 5.3.1 (as shipped in Angelo) on Windows.
 
-![Styles](images/styles.gif)
+![All 13 styles and Off](images/styles.gif)
 
 ## Install
 
-Download `smear_53-1.4.0.zip` from this fork's Releases page, then Edit > Preferences > Add-ons > arrow menu > Install from Disk.
+Download [SMEARIT-1.4.0.zip](SMEARIT-1.4.0.zip) (open the link, then **Download raw file**), then Edit > Preferences > Add-ons > arrow menu > Install from Disk and pick the zip.
 
 ## What changed
 
