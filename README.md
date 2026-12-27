@@ -1,8 +1,7 @@
-# SMEAR for Blender 5.3 (unofficial)
+# SMEARIT for Blender 5.3 
 
 A modified copy of [SMEAR](https://github.com/MoStyle/SMEAR) 1.1.8 (commit 0dba837), the smear-frame add-on by
-Jean Basset, Pierre Bénard and Pascal Barla (Inria, MoStyle project). This is **not** the official add-on: for Blender 4.2
-use the original. Please cite their paper, [SMEAR: Stylized Motion Exaggeration with ARt-direction](https://hal.science/hal-04576817v1/document), SIGGRAPH 2024.
+Jean Basset, Pierre Bénard and Pascal Barla (Inria, MoStyle project).  Please cite their paper, [SMEAR: Stylized Motion Exaggeration with ARt-direction](https://hal.science/hal-04576817v1/document), SIGGRAPH 2024.
 
 Tested with Blender 5.3.1 (as shipped in Angelo) on Windows.
 
